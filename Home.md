@@ -1,1 +1,1 @@
-Welcome to the sharpdata wiki!
+[DbTypes x SqlServer](https://github.com/SharpTools/sharpdata/wiki/DbTypes-x-SqlServer)
